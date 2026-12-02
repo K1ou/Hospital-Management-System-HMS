@@ -1,0 +1,131 @@
+.diagnosis-container {
+  padding: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.diagnosis-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.diagnosis-title {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+  font-weight: 700;
+}
+
+.btn-create {
+  background-color: #2ecc71;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s;
+}
+
+.btn-create:hover {
+  background-color: #27ae60;
+}
+
+.error-alert {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  border: 1px solid #fecaca;
+}
+
+.table-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.loading-state,
+.empty-state {
+  padding: 40px;
+  text-align: center;
+  color: #64748b;
+}
+
+.diagnosis-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diagnosis-table th {
+  border-bottom: 2px solid #f1f5f9;
+  padding: 16px;
+  text-align: left;
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.diagnosis-table td {
+  border-bottom: 1px solid #f1f5f9;
+  padding: 16px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.diagnosis-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.btn-action {
+  margin-right: 8px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  font-size: 13px;
+  background-color: white;
+  transition: all 0.2s;
+}
+
+.btn-action:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+}
+
+.btn-action:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-delete {
+  color: #ef4444;
+  border-color: #fecaca;
+}
+
+.btn-delete:hover {
+  background-color: #fef2f2;
+  border-color: #ef4444;
+}
+
+.pagination {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.page-info {
+  color: #666;
+  font-size: 14px;
+}
